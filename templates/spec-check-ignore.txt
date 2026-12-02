@@ -1,0 +1,2 @@
+# Bewusst akzeptierte Prüfmeldungen: ein Textfragment der Meldung pro Zeile.
+# Beispiel: FR-021: von keinem Use Case realisiert

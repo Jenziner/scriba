@@ -1,0 +1,12 @@
+@startuml Use Cases Overview
+left to right direction
+
+actor "[Rolle]" as rolle1
+
+rectangle "[Echter Systemname]" {
+    usecase "UC-001\n[Name des Use Case]" as UC001
+}
+
+rolle1 --> UC001
+
+@enduml
