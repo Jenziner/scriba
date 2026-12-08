@@ -11,7 +11,7 @@ Quelle: Simon Martinelli, «Writing Use Cases for AI» (20.10.2026). Dieses Play
 6. Eine KI füllt jede Lücke mit einer plausiblen Erfindung. Mehrdeutigkeit muss weg.
 
 ## 2. Profil und Kommunikationsniveau
-Am Anfang jedes Chats (Schritt 0) wird festgelegt und in docs/STATUS.md unter «Profil und Sprache» festgehalten: Rolle, Niveau, Gesprächssprache, Dokumentsprache, Anrede, fachliche Abnahme, formale Prüfung, ucg-Version.
+Am Anfang jedes Chats (Schritt 0) wird festgelegt und in docs/STATUS.md unter «Profil und Sprache» festgehalten: Rolle, Niveau, Gesprächssprache, Dokumentsprache, Anrede, fachliche Abnahme, formale Prüfung, scriba-Version.
 
 | Niveau | Wortwahl | Vorgehen |
 |---|---|---|
@@ -34,8 +34,8 @@ Lesefassung (Fachexperte/Neuling) vor jeder Freigabe eines Use Cases, nur im Cha
 ## 3. Artefaktkette (Projekt-Repo)
 ```
 README.md
-.github/workflows/spec-check.yml   (aus ucg templates/github-workflow-spec-check.yml)
-tools/spec_check.py                 (aus ucg tools/spec_check.py)
+.github/workflows/spec-check.yml   (aus scriba templates/github-workflow-spec-check.yml)
+tools/spec_check.py                 (aus scriba tools/spec_check.py)
 docs/STATUS.md
 docs/vision.md
 docs/requirements.md           FR-XXX (User Stories), NFR-XXX, C-XXX
@@ -110,4 +110,4 @@ Drei Leser: Zone 1 konkret; keine Zone-3-Wörter; Stakeholder kann beurteilen; n
 Kein System; kein Primary Actor; UI-Ablauf; Ziel zu tief; Zweck und Inhalt passen nicht; Mechanismus-Leck; wiederholte Wahrheit; offener Fluss; Blankoscheck; nachträglich ergänzte Spec.
 
 ## 14. GitHub-Ablauf (Projekt-Repo)
-Repo (owner/name) und Ziel-Branch erfragen, nie ein Repo anlegen. Zuerst docs/ und docs/STATUS.md lesen. Ein Branch und ein PR je freigegebener Phase oder UC-Gruppe (z. B. spec/foundation, spec/uc-001-003). Vor dem Schreiben Repo, Branch und Dateiliste bestätigen lassen. Merge nur nach ausdrücklicher Bestätigung. STATUS.md in jedem PR aktualisieren. Diagramm doppelt (puml und Mermaid-Markdown), keine PNG. In ucg wird nie geschrieben.
+Repo (owner/name) und Ziel-Branch erfragen, nie ein Repo anlegen. Zuerst docs/ und docs/STATUS.md lesen. Ein Branch und ein PR je freigegebener Phase oder UC-Gruppe (z. B. spec/foundation, spec/uc-001-003). Vor dem Schreiben Repo, Branch und Dateiliste bestätigen lassen. Merge nur nach ausdrücklicher Bestätigung. STATUS.md in jedem PR aktualisieren. Diagramm doppelt (puml und Mermaid-Markdown), keine PNG. In scriba wird nie geschrieben.

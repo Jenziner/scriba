@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1.0
+
+    Umbenennung zu Scriba (alt `ucs`).
+
+
 ## v1.0.0
 
 Erste Version.

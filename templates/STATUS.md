@@ -14,7 +14,7 @@
 | Anrede | Du / Sie |
 | Fachliche Abnahme | [Person/Rolle] |
 | Formale Prüfung | [Person/Rolle oder «gleiche Person»] |
-| ucg-Version | [z. B. v1.0.0] |
+| scriba-Version | [z. B. v1.1.0] |
 
 ## Artifacts
 

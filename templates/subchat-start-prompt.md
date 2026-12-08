@@ -1,7 +1,7 @@
 # Start-Prompt für Teil-Chat (vom Chat erzeugt)
 
 Projekt-Repo: [owner/name], Basis-Branch: [main]
-ucg-Version: [v1.0.0]
+scriba-Version: [v1.1.0]
 Modus: [Greenfield | Brownfield]
 Profil: siehe docs/STATUS.md, Abschnitt «Profil und Sprache»
 Bereits freigegeben und gemergt: [Dateiliste]

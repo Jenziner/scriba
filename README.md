@@ -1,4 +1,4 @@
-# ucg – UseCase-Generator
+# scriba – UseCase-Generator
 
 Regelwerk, Vorlagen und Prüfskript für KI-gestützte Erstellung abgenommener Use-Case-Spezifikationen nach dem AI Unified Process. Ein Perplexity-Space (oder ein anderes KI-Tool) liest dieses Repo und führt Benutzer im Chat durch die Erstellung. Das Ergebnis landet als Pull Request im jeweiligen Projekt-Repo.
 
