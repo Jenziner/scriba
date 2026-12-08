@@ -1,6 +1,8 @@
 # scriba – UseCase-Generator
 
-Regelwerk, Vorlagen und Prüfskript für KI-gestützte Erstellung abgenommener Use-Case-Spezifikationen nach dem AI Unified Process. Ein Perplexity-Space (oder ein anderes KI-Tool) liest dieses Repo und führt Benutzer im Chat durch die Erstellung. Das Ergebnis landet als Pull Request im jeweiligen Projekt-Repo.
+Scriba ist der technologieneutrale Agent der Methode [BRASSON](https://github.com/Jenziner/brasson): Er erarbeitet die Use-Case-Doku, die für jeden Pfad (ActaNova, Web-Anwendung, andere Plattformen) gilt.
+
+Regelwerk, Vorlagen und Prüfskript für KI-gestützte Erstellung abgenommener Use-Case-Spezifikationen nach dem AI Unified Process. Ein Space bzw. Projekt (Perplexity, ChatGPT, Claude) liest dieses Repo und führt Benutzer im Chat durch die Erstellung. Das Ergebnis landet als Pull Request im jeweiligen Projekt-Repo.
 
 Grundlage: Simon Martinelli, «Writing Use Cases for AI» (Leanpub, https://leanpub.com/writing-use-cases-for-ai), Teil des AI Unified Process (https://unifiedprocess.ai).
 

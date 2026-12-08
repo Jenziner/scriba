@@ -2,7 +2,7 @@
 
 ## v1.1.0
 
-    Umbenennung zu Scriba (alt `ucs`).
+Umbenennung zu Scriba (alt `ucg`).
 
 
 ## v1.0.0
